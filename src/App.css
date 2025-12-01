@@ -1,0 +1,8 @@
+/* Styles globaux pour l'application de gestion immobilière */
+* {
+  box-sizing: border-box;
+}
+
+html {
+  scroll-behavior: smooth;
+}
